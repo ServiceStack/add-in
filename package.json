@@ -1,6 +1,6 @@
 {
   "name": "add-in",
-  "version": "0.0.1",
+  "version": "0.0.2",
   "description": "npx add-in feature to ServiceStack projects",
   "main": "lib/index.js",
   "bin": {
