@@ -13,7 +13,7 @@ npx add-in
 Or install globally:
 
 ```bash
-npm install -g @anthropic-custom/add-in
+npm install -g add-in
 ```
 
 ## Usage
@@ -79,6 +79,14 @@ npx add-in [tag]
 npx add-in [tag1,tag2]
 ```
 
+### Run without prompts
+
+`add-in` asks for confirmation before writing files, which needs an interactive terminal. Use `-y` to skip it in scripts, CI and AI Agents, with `-p` to keep any existing files:
+
+```bash
+npx -y add-in -y -p <name> <name> ...
+```
+
 ## Options
 
 | Option | Description |
@@ -86,7 +94,7 @@ npx add-in [tag1,tag2]
 | `--help`, `-help`, `?` | Show help |
 | `-v`, `--verbose` | Enable verbose output |
 | `-s`, `--source` | Specify custom gist registry source |
-| `-f`, `--force`, `-y`, `--yes` | Skip confirmation prompts |
+| `-f`, `--force`, `-y`, `--yes` | Skip confirmation prompts, overwrites existing files unless used with `-p` |
 | `-p`, `--preserve` | Don't overwrite existing files |
 | `--ignore-ssl-errors` | Ignore SSL certificate errors |
 | `--delete` | Delete mode - remove previously mixed files |
